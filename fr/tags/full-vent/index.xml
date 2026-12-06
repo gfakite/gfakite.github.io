@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Full VenT on Go Fly A Kite</title>
+    <link>https://gfakite.github.io/fr/tags/full-vent/</link>
+    <description>Recent content in Full VenT on Go Fly A Kite</description>
+    <image>
+      <title>Go Fly A Kite</title>
+      <url>https://gfakite.github.io/img/cover.jpg</url>
+      <link>https://gfakite.github.io/img/cover.jpg</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>fr-FR</language>
+    <lastBuildDate>Sun, 04 Feb 2024 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://gfakite.github.io/fr/tags/full-vent/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GFAKite #5: full VenT</title>
+      <link>https://gfakite.github.io/fr/posts/gfakite-5-full-vent/</link>
+      <pubDate>Sun, 04 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>https://gfakite.github.io/fr/posts/gfakite-5-full-vent/</guid>
+      <description>Un revo stable qui vole lentement</description>
+    </item>
+    <item>
+      <title>GFAKite #1: full VenT</title>
+      <link>https://gfakite.github.io/fr/posts/gfakite-1-full-vent/</link>
+      <pubDate>Mon, 19 Dec 2022 00:00:00 +0000</pubDate>
+      <guid>https://gfakite.github.io/fr/posts/gfakite-1-full-vent/</guid>
+      <description>Première construction</description>
+    </item>
+  </channel>
+</rss>

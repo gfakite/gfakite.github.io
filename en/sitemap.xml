@@ -2,6 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://gfakite.github.io/statuses/flying/</loc>
+    <lastmod>2026-04-19T00:00:00+00:00</lastmod>
+    <priority>1</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://gfakite.github.io/statuses/flying/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://gfakite.github.io/fr/statuses/flying/"
+                />
+  </url><url>
     <loc>https://gfakite.github.io/posts/gfakite-8-sul-rev-1-2b/</loc>
     <lastmod>2026-04-19T00:00:00+00:00</lastmod>
     <priority>1</priority>
@@ -58,6 +72,48 @@
                 href="https://gfakite.github.io/fr/posts/"
                 />
   </url><url>
+    <loc>https://gfakite.github.io/statuses/</loc>
+    <lastmod>2026-04-19T00:00:00+00:00</lastmod>
+    <priority>1</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://gfakite.github.io/statuses/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://gfakite.github.io/fr/statuses/"
+                />
+  </url><url>
+    <loc>https://gfakite.github.io/tags/sul/</loc>
+    <lastmod>2026-04-19T00:00:00+00:00</lastmod>
+    <priority>1</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://gfakite.github.io/tags/sul/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://gfakite.github.io/fr/tags/sul/"
+                />
+  </url><url>
+    <loc>https://gfakite.github.io/tags/</loc>
+    <lastmod>2026-04-19T00:00:00+00:00</lastmod>
+    <priority>1</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://gfakite.github.io/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://gfakite.github.io/fr/tags/"
+                />
+  </url><url>
     <loc>https://gfakite.github.io/posts/gfakite-7-hardcore-vent/</loc>
     <lastmod>2026-01-16T00:00:00+00:00</lastmod>
     <priority>1</priority>
@@ -70,6 +126,20 @@
                 rel="alternate"
                 hreflang="fr-FR"
                 href="https://gfakite.github.io/fr/posts/gfakite-7-hardcore-vent/"
+                />
+  </url><url>
+    <loc>https://gfakite.github.io/tags/hardcore-vent/</loc>
+    <lastmod>2026-01-16T00:00:00+00:00</lastmod>
+    <priority>1</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://gfakite.github.io/tags/hardcore-vent/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://gfakite.github.io/fr/tags/hardcore-vent/"
                 />
   </url><url>
     <loc>https://gfakite.github.io/categories/factory-made/</loc>
@@ -86,6 +156,20 @@
                 href="https://gfakite.github.io/fr/categories/factory-made/"
                 />
   </url><url>
+    <loc>https://gfakite.github.io/tags/revolution/</loc>
+    <lastmod>2025-07-10T00:00:00+00:00</lastmod>
+    <priority>1</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://gfakite.github.io/tags/revolution/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://gfakite.github.io/fr/tags/revolution/"
+                />
+  </url><url>
     <loc>https://gfakite.github.io/posts/revolution-sle/</loc>
     <lastmod>2025-07-10T00:00:00+00:00</lastmod>
     <priority>1</priority>
@@ -98,6 +182,34 @@
                 rel="alternate"
                 hreflang="fr-FR"
                 href="https://gfakite.github.io/fr/posts/revolution-sle/"
+                />
+  </url><url>
+    <loc>https://gfakite.github.io/tags/standard/</loc>
+    <lastmod>2025-07-10T00:00:00+00:00</lastmod>
+    <priority>1</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://gfakite.github.io/tags/standard/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://gfakite.github.io/fr/tags/standard/"
+                />
+  </url><url>
+    <loc>https://gfakite.github.io/tags/extra-vent/</loc>
+    <lastmod>2025-01-08T00:00:00+00:00</lastmod>
+    <priority>1</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://gfakite.github.io/tags/extra-vent/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://gfakite.github.io/fr/tags/extra-vent/"
                 />
   </url><url>
     <loc>https://gfakite.github.io/posts/gfakite-6-extra-vent/</loc>
@@ -114,6 +226,20 @@
                 href="https://gfakite.github.io/fr/posts/gfakite-6-extra-vent/"
                 />
   </url><url>
+    <loc>https://gfakite.github.io/statuses/retired/</loc>
+    <lastmod>2024-11-23T00:00:00+00:00</lastmod>
+    <priority>1</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://gfakite.github.io/statuses/retired/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://gfakite.github.io/fr/statuses/retired/"
+                />
+  </url><url>
     <loc>https://gfakite.github.io/posts/revolution-rx/</loc>
     <lastmod>2024-11-23T00:00:00+00:00</lastmod>
     <priority>1</priority>
@@ -126,6 +252,20 @@
                 rel="alternate"
                 hreflang="fr-FR"
                 href="https://gfakite.github.io/fr/posts/revolution-rx/"
+                />
+  </url><url>
+    <loc>https://gfakite.github.io/tags/full-vent/</loc>
+    <lastmod>2024-02-04T00:00:00+00:00</lastmod>
+    <priority>1</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://gfakite.github.io/tags/full-vent/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://gfakite.github.io/fr/tags/full-vent/"
                 />
   </url><url>
     <loc>https://gfakite.github.io/posts/gfakite-5-full-vent/</loc>
@@ -182,6 +322,20 @@
                 rel="alternate"
                 hreflang="fr-FR"
                 href="https://gfakite.github.io/fr/posts/gfakite-3-mid-vent/"
+                />
+  </url><url>
+    <loc>https://gfakite.github.io/tags/mid-vent/</loc>
+    <lastmod>2023-02-28T00:00:00+00:00</lastmod>
+    <priority>1</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://gfakite.github.io/tags/mid-vent/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://gfakite.github.io/fr/tags/mid-vent/"
                 />
   </url><url>
     <loc>https://gfakite.github.io/posts/gfakite-2-mid-vent/</loc>
@@ -263,19 +417,6 @@
                 rel="alternate"
                 hreflang="fr-FR"
                 href="https://gfakite.github.io/fr/notes/"
-                />
-  </url><url>
-    <loc>https://gfakite.github.io/tags/</loc>
-    <priority>1</priority>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://gfakite.github.io/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="fr-FR"
-                href="https://gfakite.github.io/fr/tags/"
                 />
   </url>
 </urlset>
