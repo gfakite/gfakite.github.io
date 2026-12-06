@@ -9,8 +9,8 @@
       <url>https://gfakite.github.io/img/cover.jpg</url>
       <link>https://gfakite.github.io/img/cover.jpg</link>
     </image>
-    <generator>Hugo -- 0.156.0</generator>
-    <language>en-us</language>
+    <generator>Hugo</generator>
+    <language>en-US</language>
     <lastBuildDate>Sun, 19 Apr 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://gfakite.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -21,137 +21,11 @@
       <description>A QuadKites dot org SUL kite</description>
     </item>
     <item>
-      <title>about</title>
-      <link>https://gfakite.github.io/about/</link>
-      <pubDate>Wed, 04 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://gfakite.github.io/about/</guid>
-      <description>&lt;p&gt;Nothing fancy, just some content about four-line kites. An unknown website with deindexed content. A speck of dust lost in the InterWebSpace&lt;/p&gt;
-&lt;p&gt;With no pretensions whatsoever&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;François Kite&lt;/em&gt; for &lt;em&gt;GFAKite&lt;/em&gt;, alias &lt;em&gt;GFAKiteFrancois&lt;/em&gt;&lt;/p&gt;
-&lt;figure&gt;
-    &lt;img loading=&#34;lazy&#34; src=&#34;https://gfakite.github.io/img/about.webp&#34;
-         alt=&#34;uoı̣ssǝs ʇɥƃı̣ןɟ ǝpı̣sɐǝs :uʍop ǝpı̣sdꓵ&#34;/&gt; &lt;figcaption&gt;
-            &lt;p&gt;uoı̣ssǝs ʇɥƃı̣ןɟ ǝpı̣sɐǝs :uʍop ǝpı̣sdꓵ&lt;/p&gt;
-        &lt;/figcaption&gt;
-&lt;/figure&gt;</description>
-    </item>
-    <item>
-      <title>notes</title>
-      <link>https://gfakite.github.io/notes/</link>
-      <pubDate>Tue, 17 Feb 2026 14:47:29 +0000</pubDate>
-      <guid>https://gfakite.github.io/notes/</guid>
-      <description>&lt;p&gt;Fully amateur-built projects for conducting experiments, making discoveries, and flying&lt;/p&gt;
-&lt;p&gt;And factory-made kites to mix things up&lt;/p&gt;
-&lt;h2 id=&#34;handmade-kites&#34;&gt;handmade kites&lt;/h2&gt;
-&lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;nm&lt;/th&gt;
-          &lt;th&gt;rev&lt;/th&gt;
-          &lt;th&gt;tp&lt;/th&gt;
-          &lt;th&gt;link&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;GFAKite #9&lt;/td&gt;
-          &lt;td&gt;1&lt;/td&gt;
-          &lt;td&gt;SUL&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;GFAKite #8&lt;/td&gt;
-          &lt;td&gt;1.2b&lt;/td&gt;
-          &lt;td&gt;SUL&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://gfakite.github.io/posts/gfakite-8-sul-rev-1-2b&#34;&gt;see more&lt;/a&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;GFAKite #4&lt;/td&gt;
-          &lt;td&gt;1.5&lt;/td&gt;
-          &lt;td&gt;ST&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://gfakite.github.io/posts/gfakite-4-standard&#34;&gt;see more&lt;/a&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;GFAKite #3&lt;/td&gt;
-          &lt;td&gt;1.5&lt;/td&gt;
-          &lt;td&gt;MV - 8 %&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://gfakite.github.io/posts/gfakite-3-mid-vent&#34;&gt;see more&lt;/a&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;GFAKite #2&lt;/td&gt;
-          &lt;td&gt;1.5&lt;/td&gt;
-          &lt;td&gt;MV - 18 %&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://gfakite.github.io/posts/gfakite-2-mid-vent&#34;&gt;see more&lt;/a&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;GFAKite #1&lt;/td&gt;
-          &lt;td&gt;1.5&lt;/td&gt;
-          &lt;td&gt;VT - 26 %&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://gfakite.github.io/posts/gfakite-1-full-vent&#34;&gt;see more&lt;/a&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;GFAKite #5&lt;/td&gt;
-          &lt;td&gt;1.5&lt;/td&gt;
-          &lt;td&gt;VT - 30 %&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://gfakite.github.io/posts/gfakite-5-full-vent&#34;&gt;see more&lt;/a&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;GFAKite #6&lt;/td&gt;
-          &lt;td&gt;1.5&lt;/td&gt;
-          &lt;td&gt;XV - 40 %&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://gfakite.github.io/posts/gfakite-6-extra-vent&#34;&gt;see more&lt;/a&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;GFAKite #7&lt;/td&gt;
-          &lt;td&gt;1.5&lt;/td&gt;
-          &lt;td&gt;HV - 58 %&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://gfakite.github.io/posts/gfakite-7-hardcore-vent&#34;&gt;see more&lt;/a&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
-&lt;h2 id=&#34;factory-made-kites&#34;&gt;factory-made kites&lt;/h2&gt;
-&lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;nm&lt;/th&gt;
-          &lt;th&gt;rev&lt;/th&gt;
-          &lt;th&gt;tp&lt;/th&gt;
-          &lt;th&gt;link&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;revolution RX&lt;/td&gt;
-          &lt;td&gt;1.5&lt;/td&gt;
-          &lt;td&gt;ST&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://gfakite.github.io/posts/revolution-rx&#34;&gt;see more&lt;/a&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;revolution SLE&lt;/td&gt;
-          &lt;td&gt;1.5&lt;/td&gt;
-          &lt;td&gt;ST&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://gfakite.github.io/posts/revolution-sle&#34;&gt;see more&lt;/a&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;revolution Supersonic&lt;/td&gt;
-          &lt;td&gt;1.44&lt;/td&gt;
-          &lt;td&gt;ST&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://gfakite.github.io/posts/revolution-supersonic&#34;&gt;see more&lt;/a&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
-&lt;h2 id=&#34;kite-bags&#34;&gt;kite bags&lt;/h2&gt;
-&lt;figure&gt;
-    &lt;img loading=&#34;lazy&#34; src=&#34;https://gfakite.github.io/img/notes.webp&#34;
-         alt=&#34;Almost the entire collection, Brouwersdam Beach&#34;/&gt; &lt;figcaption&gt;
-            &lt;p&gt;Almost the entire collection, Brouwersdam Beach&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>GFAKite #7: Hardcore Vent</title>
       <link>https://gfakite.github.io/posts/gfakite-7-hardcore-vent/</link>
       <pubDate>Fri, 16 Jan 2026 00:00:00 +0000</pubDate>
       <guid>https://gfakite.github.io/posts/gfakite-7-hardcore-vent/</guid>
-      <description>An octagon pattern for strong winds</description>
+      <description>An OctAgOn pattern for strong winds</description>
     </item>
     <item>
       <title>revolution SLE</title>
@@ -170,7 +44,7 @@
     <item>
       <title>revolution RX</title>
       <link>https://gfakite.github.io/posts/revolution-rx/</link>
-      <pubDate>Sat, 23 Nov 2024 14:47:29 +0000</pubDate>
+      <pubDate>Sat, 23 Nov 2024 00:00:00 +0000</pubDate>
       <guid>https://gfakite.github.io/posts/revolution-rx/</guid>
       <description>Bought to test 5/16&amp;#34; rods and reflex springs</description>
     </item>
@@ -200,7 +74,7 @@
       <link>https://gfakite.github.io/posts/gfakite-3-mid-vent/</link>
       <pubDate>Tue, 28 Feb 2023 00:00:00 +0000</pubDate>
       <guid>https://gfakite.github.io/posts/gfakite-3-mid-vent/</guid>
-      <description>Version with T connectors</description>
+      <description>Semi vented with T connectors</description>
     </item>
     <item>
       <title>GFAKite #2: Mid Vent</title>
@@ -215,6 +89,36 @@
       <pubDate>Mon, 19 Dec 2022 00:00:00 +0000</pubDate>
       <guid>https://gfakite.github.io/posts/gfakite-1-full-vent/</guid>
       <description>First kite made</description>
+    </item>
+    <item>
+      <title>about</title>
+      <link>https://gfakite.github.io/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://gfakite.github.io/about/</guid>
+      <description>&lt;p&gt;Nothing fancy, just some content about four-line kites. An unknown website with deindexed content. A speck of dust lost in the InterWebSpace&lt;/p&gt;
+&lt;p&gt;With no pretensions whatsoever&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;François Kite&lt;/em&gt; for &lt;em&gt;GFAKite&lt;/em&gt;, alias &lt;em&gt;GFAKiteFrancois&lt;/em&gt;&lt;/p&gt;
+&lt;figure&gt;
+    &lt;img loading=&#34;lazy&#34; src=&#34;https://gfakite.github.io/img/about.webp&#34;
+         alt=&#34;uoı̣ssǝs ʇɥƃı̣ןɟ ǝpı̣sɐǝs :uʍop ǝpı̣sdꓵ&#34;/&gt; &lt;figcaption&gt;
+            &lt;p&gt;uoı̣ssǝs ʇɥƃı̣ןɟ ǝpı̣sɐǝs :uʍop ǝpı̣sdꓵ&lt;/p&gt;
+        &lt;/figcaption&gt;
+&lt;/figure&gt;</description>
+    </item>
+    <item>
+      <title>notes</title>
+      <link>https://gfakite.github.io/notes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://gfakite.github.io/notes/</guid>
+      <description>&lt;p&gt;Fully amateur-built projects for conducting experiments, making discoveries, and flying&lt;/p&gt;
+&lt;p&gt;And factory-made kites to mix things up&lt;/p&gt;
+&lt;h2 id=&#34;kite-bags&#34;&gt;kite bags&lt;/h2&gt;
+&lt;figure&gt;
+    &lt;img loading=&#34;lazy&#34; src=&#34;https://gfakite.github.io/img/notes.webp&#34;
+         alt=&#34;Almost the entire collection, Brouwersdam Beach&#34;/&gt; &lt;figcaption&gt;
+            &lt;p&gt;Almost the entire collection, Brouwersdam Beach&lt;/p&gt;
+        &lt;/figcaption&gt;
+&lt;/figure&gt;</description>
     </item>
   </channel>
 </rss>
