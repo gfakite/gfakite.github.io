@@ -394,20 +394,6 @@
                 href="https://gfakite.github.io/fr/about/"
                 />
   </url><url>
-    <loc>https://gfakite.github.io/fr/</loc>
-    <lastmod>2022-12-19T00:00:00+00:00</lastmod>
-    <priority>1</priority>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://gfakite.github.io/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="fr-FR"
-                href="https://gfakite.github.io/fr/"
-                />
-  </url><url>
     <loc>https://gfakite.github.io/fr/archives/</loc>
     <lastmod>2022-12-19T00:00:00+00:00</lastmod>
     <priority>1</priority>
@@ -448,6 +434,20 @@
                 rel="alternate"
                 hreflang="fr-FR"
                 href="https://gfakite.github.io/fr/posts/gfakite-1-full-vent/"
+                />
+  </url><url>
+    <loc>https://gfakite.github.io/fr/</loc>
+    <lastmod>2022-12-19T00:00:00+00:00</lastmod>
+    <priority>1</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://gfakite.github.io/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://gfakite.github.io/fr/"
                 />
   </url>
 </urlset>

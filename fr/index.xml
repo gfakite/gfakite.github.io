@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Accueil on Go Fly A Kite</title>
+    <title>Go Fly A Kite</title>
     <link>https://gfakite.github.io/fr/</link>
-    <description>Recent content in Accueil on Go Fly A Kite</description>
+    <description>Recent content on Go Fly A Kite</description>
     <image>
       <title>Go Fly A Kite</title>
       <url>https://gfakite.github.io/img/cover.jpg</url>
@@ -102,15 +102,7 @@
       <link>https://gfakite.github.io/fr/about/</link>
       <pubDate>Mon, 19 Dec 2022 00:00:00 +0000</pubDate>
       <guid>https://gfakite.github.io/fr/about/</guid>
-      <description>&lt;p&gt;Rien d&amp;rsquo;extraordinatire, juste quelques contenus sur les cerfs-volants à quatre lignes. Un site web inconnu avec des contenus désindexés. Une poussière perdue dans l&amp;rsquo;InterWebSpace&lt;/p&gt;
-&lt;p&gt;Sans prétention aucune&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;François Kite&lt;/em&gt; pour &lt;em&gt;GFAKite&lt;/em&gt;, alias &lt;em&gt;GFAKiteFrancois&lt;/em&gt;&lt;/p&gt;
-&lt;figure&gt;
-    &lt;img loading=&#34;lazy&#34; src=&#34;https://gfakite.github.io/img/about.webp&#34;
-         alt=&#34;ɹǝɯ ǝp pɹoq uǝ ןoʌ :ǝsɹǝʌuı̣ ןoꓥ&#34;/&gt; &lt;figcaption&gt;
-            &lt;p&gt;ɹǝɯ ǝp pɹoq uǝ ןoʌ :ǝsɹǝʌuı̣ ןoꓥ&lt;/p&gt;
-        &lt;/figcaption&gt;
-&lt;/figure&gt;</description>
+      <description>Quelques mots sur François Kite and GFAKite</description>
     </item>
     <item>
       <title>GFAKite #1: full VenT</title>

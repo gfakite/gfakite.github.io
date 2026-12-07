@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Home on Go Fly A Kite</title>
+    <title>Go Fly A Kite</title>
     <link>https://gfakite.github.io/</link>
-    <description>Recent content in Home on Go Fly A Kite</description>
+    <description>Recent content on Go Fly A Kite</description>
     <image>
       <title>Go Fly A Kite</title>
       <url>https://gfakite.github.io/img/cover.jpg</url>
@@ -102,15 +102,7 @@
       <link>https://gfakite.github.io/about/</link>
       <pubDate>Mon, 19 Dec 2022 00:00:00 +0000</pubDate>
       <guid>https://gfakite.github.io/about/</guid>
-      <description>&lt;p&gt;Nothing fancy, just some content about four-line kites. An unknown website with deindexed content. A speck of dust lost in the InterWebSpace&lt;/p&gt;
-&lt;p&gt;With no pretensions whatsoever&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;François Kite&lt;/em&gt; for &lt;em&gt;GFAKite&lt;/em&gt;, alias &lt;em&gt;GFAKiteFrancois&lt;/em&gt;&lt;/p&gt;
-&lt;figure&gt;
-    &lt;img loading=&#34;lazy&#34; src=&#34;https://gfakite.github.io/img/about.webp&#34;
-         alt=&#34;uoı̣ssǝs ʇɥƃı̣ןɟ ǝpı̣sɐǝs :uʍop ǝpı̣sdꓵ&#34;/&gt; &lt;figcaption&gt;
-            &lt;p&gt;uoı̣ssǝs ʇɥƃı̣ןɟ ǝpı̣sɐǝs :uʍop ǝpı̣sdꓵ&lt;/p&gt;
-        &lt;/figcaption&gt;
-&lt;/figure&gt;</description>
+      <description>A few words on François Kite and GFAKite</description>
     </item>
     <item>
       <title>GFAKite #1: full VenT</title>
