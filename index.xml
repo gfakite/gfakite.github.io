@@ -11,8 +11,20 @@
     </image>
     <generator>Hugo</generator>
     <language>en-US</language>
-    <lastBuildDate>Sun, 19 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://gfakite.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Myth of Kite Flying</title>
+      <link>https://gfakite.github.io/notes/myths/</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://gfakite.github.io/notes/myths/</guid>
+      <description>&lt;h2 id=&#34;3-urban-legends&#34;&gt;3 urban legends&lt;/h2&gt;
+&lt;h2 id=&#34;a-kite-cannot-fly-without-wind&#34;&gt;A kite cannot fly without wind&lt;/h2&gt;
+&lt;p&gt;False statement: Indoor kites can fly indoors, even with all doors and windows closed!&lt;/p&gt;
+&lt;h2 id=&#34;throwing-a-kite-helps-it-take-off&#34;&gt;Throwing a kite helps it take off&lt;/h2&gt;
+&lt;p&gt;Both an aircraft and a kite fly thanks to lift.&lt;/p&gt;
+&lt;p&gt;When taking off, an aircraft follows the runway and the pilot operates the controls to get it airborne. The principle is exactly the same with a kite: once the sail is pressurised, the pilot simply needs to operate the handles to make it take off.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>GFAKite #8: SUL rev 1.2b</title>
       <link>https://gfakite.github.io/posts/gfakite-8-sul-rev-1-2b/</link>
@@ -40,6 +52,13 @@
       <pubDate>Wed, 08 Jan 2025 00:00:00 +0000</pubDate>
       <guid>https://gfakite.github.io/posts/gfakite-6-extra-vent/</guid>
       <description>Icarex strips for flying in strong winds</description>
+    </item>
+    <item>
+      <title>Kite bags</title>
+      <link>https://gfakite.github.io/notes/kite-bags/</link>
+      <pubDate>Mon, 09 Dec 2024 00:00:00 +0000</pubDate>
+      <guid>https://gfakite.github.io/notes/kite-bags/</guid>
+      <description>Quelques points de détails sur ce qui protège les voiles</description>
     </item>
     <item>
       <title>revolution RX</title>
@@ -84,16 +103,9 @@
       <description>Second version with a few improvements</description>
     </item>
     <item>
-      <title>GFAKite #1: full VenT</title>
-      <link>https://gfakite.github.io/posts/gfakite-1-full-vent/</link>
-      <pubDate>Mon, 19 Dec 2022 00:00:00 +0000</pubDate>
-      <guid>https://gfakite.github.io/posts/gfakite-1-full-vent/</guid>
-      <description>First kite made</description>
-    </item>
-    <item>
       <title>about</title>
       <link>https://gfakite.github.io/about/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 19 Dec 2022 00:00:00 +0000</pubDate>
       <guid>https://gfakite.github.io/about/</guid>
       <description>&lt;p&gt;Nothing fancy, just some content about four-line kites. An unknown website with deindexed content. A speck of dust lost in the InterWebSpace&lt;/p&gt;
 &lt;p&gt;With no pretensions whatsoever&lt;/p&gt;
@@ -106,19 +118,11 @@
 &lt;/figure&gt;</description>
     </item>
     <item>
-      <title>notes</title>
-      <link>https://gfakite.github.io/notes/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://gfakite.github.io/notes/</guid>
-      <description>&lt;p&gt;Fully amateur-built projects for conducting experiments, making discoveries, and flying&lt;/p&gt;
-&lt;p&gt;And factory-made kites to mix things up&lt;/p&gt;
-&lt;h2 id=&#34;kite-bags&#34;&gt;kite bags&lt;/h2&gt;
-&lt;figure&gt;
-    &lt;img loading=&#34;lazy&#34; src=&#34;https://gfakite.github.io/img/notes.webp&#34;
-         alt=&#34;Almost the entire collection, Brouwersdam Beach&#34;/&gt; &lt;figcaption&gt;
-            &lt;p&gt;Almost the entire collection, Brouwersdam Beach&lt;/p&gt;
-        &lt;/figcaption&gt;
-&lt;/figure&gt;</description>
+      <title>GFAKite #1: full VenT</title>
+      <link>https://gfakite.github.io/posts/gfakite-1-full-vent/</link>
+      <pubDate>Mon, 19 Dec 2022 00:00:00 +0000</pubDate>
+      <guid>https://gfakite.github.io/posts/gfakite-1-full-vent/</guid>
+      <description>First kite made</description>
     </item>
   </channel>
 </rss>

@@ -11,8 +11,20 @@
     </image>
     <generator>Hugo</generator>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 19 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://gfakite.github.io/fr/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mythe de la pratique du cerf-volant</title>
+      <link>https://gfakite.github.io/fr/notes/myths/</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://gfakite.github.io/fr/notes/myths/</guid>
+      <description>&lt;h2 id=&#34;3-légendes-urbaines&#34;&gt;3 légendes urbaines&lt;/h2&gt;
+&lt;h3 id=&#34;un-cerf-volant-ne-peut-pas-voler-sans-vent&#34;&gt;Un cerf-volant ne peut pas voler sans vent&lt;/h3&gt;
+&lt;p&gt;Assertion fausse: les cerfs-volants &lt;em&gt;indoor&lt;/em&gt; volent en salle (avec les portes et fenêtres fermées)&lt;/p&gt;
+&lt;h3 id=&#34;lancer-le-cerf-volant-aide-au-décollage&#34;&gt;Lancer le cerf-volant aide au décollage&lt;/h3&gt;
+&lt;p&gt;Un avion et un cerf-volant volent grâce à la portance&lt;/p&gt;
+&lt;p&gt;Lors d&amp;rsquo;une procédure d&amp;rsquo;envol d&amp;rsquo;avion, le pilote prend la piste puis actionne les commandes pour faire décoller l&amp;rsquo;appareil. C&amp;rsquo;est le même principe pour un cerf-volant: quand la voile est sous pression, le pilote n&amp;rsquo;a qu&amp;rsquo;à actionner les poignées pour faire décoller la voile&lt;/p&gt;</description>
+    </item>
     <item>
       <title>GFAKite #8: SUL rev 1.2b</title>
       <link>https://gfakite.github.io/fr/posts/gfakite-8-sul-rev-1-2b/</link>
@@ -40,6 +52,13 @@
       <pubDate>Wed, 08 Jan 2025 00:00:00 +0000</pubDate>
       <guid>https://gfakite.github.io/fr/posts/gfakite-6-extra-vent/</guid>
       <description>Bandes d&amp;#39;icarex pour voler par vent fort</description>
+    </item>
+    <item>
+      <title>Housses de voile</title>
+      <link>https://gfakite.github.io/fr/notes/kite-bags/</link>
+      <pubDate>Mon, 09 Dec 2024 00:00:00 +0000</pubDate>
+      <guid>https://gfakite.github.io/fr/notes/kite-bags/</guid>
+      <description>Quelques points de détails sur ce qui protège les voiles</description>
     </item>
     <item>
       <title>revolution RX</title>
@@ -84,16 +103,9 @@
       <description>2ème fabrication avec quelques améliorations</description>
     </item>
     <item>
-      <title>GFAKite #1: full VenT</title>
-      <link>https://gfakite.github.io/fr/posts/gfakite-1-full-vent/</link>
-      <pubDate>Mon, 19 Dec 2022 00:00:00 +0000</pubDate>
-      <guid>https://gfakite.github.io/fr/posts/gfakite-1-full-vent/</guid>
-      <description>Première construction</description>
-    </item>
-    <item>
       <title>à propos</title>
       <link>https://gfakite.github.io/fr/about/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 19 Dec 2022 00:00:00 +0000</pubDate>
       <guid>https://gfakite.github.io/fr/about/</guid>
       <description>&lt;p&gt;Rien d&amp;rsquo;extraordinatire, juste quelques contenus sur les cerfs-volants à quatre lignes. Un site web inconnu avec des contenus désindexés. Une poussière perdue dans l&amp;rsquo;InterWebSpace&lt;/p&gt;
 &lt;p&gt;Sans prétention aucune&lt;/p&gt;
@@ -106,19 +118,11 @@
 &lt;/figure&gt;</description>
     </item>
     <item>
-      <title>notes</title>
-      <link>https://gfakite.github.io/fr/notes/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://gfakite.github.io/fr/notes/</guid>
-      <description>&lt;p&gt;Constructions 100% amateur pour expérimenter, faire des découvertes et voler&lt;/p&gt;
-&lt;p&gt;Et d&amp;rsquo;autres cerfs-volants produits en grande série, pour changer un peu&lt;/p&gt;
-&lt;h2 id=&#34;housses-de-voile&#34;&gt;housses de voile&lt;/h2&gt;
-&lt;figure&gt;
-    &lt;img loading=&#34;lazy&#34; src=&#34;https://gfakite.github.io/img/notes.webp&#34;
-         alt=&#34;Presque la collection complète, plage de Brouwersdam&#34;/&gt; &lt;figcaption&gt;
-            &lt;p&gt;Presque la collection complète, plage de Brouwersdam&lt;/p&gt;
-        &lt;/figcaption&gt;
-&lt;/figure&gt;</description>
+      <title>GFAKite #1: full VenT</title>
+      <link>https://gfakite.github.io/fr/posts/gfakite-1-full-vent/</link>
+      <pubDate>Mon, 19 Dec 2022 00:00:00 +0000</pubDate>
+      <guid>https://gfakite.github.io/fr/posts/gfakite-1-full-vent/</guid>
+      <description>Première construction</description>
     </item>
   </channel>
 </rss>
