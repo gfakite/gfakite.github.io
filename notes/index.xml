@@ -14,18 +14,18 @@
     <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://gfakite.github.io/notes/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>3 urban legends</title>
+      <title>urban legends</title>
       <link>https://gfakite.github.io/notes/myths/</link>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://gfakite.github.io/notes/myths/</guid>
-      <description>The Myth of Kite Flying</description>
+      <description>Main myths about kite flying</description>
     </item>
     <item>
       <title>Kite bags</title>
       <link>https://gfakite.github.io/notes/kite-bags/</link>
       <pubDate>Mon, 09 Dec 2024 00:00:00 +0000</pubDate>
       <guid>https://gfakite.github.io/notes/kite-bags/</guid>
-      <description>Quelques points de détails sur ce qui protège les voiles</description>
+      <description>A few details about what protects the sails</description>
     </item>
   </channel>
 </rss>

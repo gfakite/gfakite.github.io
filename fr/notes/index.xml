@@ -14,18 +14,18 @@
     <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://gfakite.github.io/fr/notes/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>3 légendes urbaines</title>
+      <title>légendes urbaines</title>
       <link>https://gfakite.github.io/fr/notes/myths/</link>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://gfakite.github.io/fr/notes/myths/</guid>
-      <description>Quelques mythes sur la pratique du cerf-volant</description>
+      <description>Principaux mythes sur la pratique du cerf-volant</description>
     </item>
     <item>
       <title>Housses de voile</title>
       <link>https://gfakite.github.io/fr/notes/kite-bags/</link>
       <pubDate>Mon, 09 Dec 2024 00:00:00 +0000</pubDate>
       <guid>https://gfakite.github.io/fr/notes/kite-bags/</guid>
-      <description>Quelques points de détails sur ce qui protège les voiles</description>
+      <description>Points de détails sur ce qui protège les voiles</description>
     </item>
   </channel>
 </rss>
