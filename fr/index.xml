@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo</generator>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://gfakite.github.io/fr/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Plage de vent</title>
+      <link>https://gfakite.github.io/fr/notes/wind-chart/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://gfakite.github.io/fr/notes/wind-chart/</guid>
+      <description>Quel cerf-volant faire voler selon les conditions de vent</description>
+    </item>
     <item>
       <title>Légendes urbaines</title>
       <link>https://gfakite.github.io/fr/notes/myths/</link>

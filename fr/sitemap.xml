@@ -2,6 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://gfakite.github.io/fr/notes/wind-chart/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <priority>1</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://gfakite.github.io/notes/wind-chart/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://gfakite.github.io/fr/notes/wind-chart/"
+                />
+  </url><url>
     <loc>https://gfakite.github.io/fr/categories/factory-made/</loc>
     <lastmod>2026-12-07T00:00:00+00:00</lastmod>
     <priority>1</priority>
