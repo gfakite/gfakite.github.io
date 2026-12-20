@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>SUL on Go Fly A Kite</title>
-    <link>https://gfakite.github.io/fr/tags/sul/</link>
-    <description>Recent content in SUL on Go Fly A Kite</description>
+    <title>Super Ultra Light on Go Fly A Kite</title>
+    <link>https://gfakite.github.io/fr/tags/super-ultra-light/</link>
+    <description>Recent content in Super Ultra Light on Go Fly A Kite</description>
     <image>
       <title>Go Fly A Kite</title>
       <url>https://gfakite.github.io/img/cover.jpg</url>
@@ -12,7 +12,7 @@
     <generator>Hugo</generator>
     <language>fr-FR</language>
     <lastBuildDate>Sun, 19 Apr 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://gfakite.github.io/fr/tags/sul/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://gfakite.github.io/fr/tags/super-ultra-light/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>GFAKite #8: SUL Rev 1.2b</title>
       <link>https://gfakite.github.io/fr/posts/gfakite-8-sul-rev-1-2b/</link>
